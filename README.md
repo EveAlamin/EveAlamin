@@ -18,15 +18,13 @@
 
 ## <sub>Sobre mim</sub>
 
-Estudante de Sistemas de Informação na Universidade Federal de Uberlândia (UFU), com foco em Cibersegurança, Redes de Computadores e Automação.
+Estudante de Sistemas de Informação na UFU, com foco em Cibersegurança, Redes de Computadores e Automação. Atualmente, atuo na área de Tecnologia do Tribanco.
 
-Atualmente, atuo na área de Tecnologia do Tribanco, com experiência em ambientes corporativos de TI, investigação de incidentes e desenvolvimento de soluções para automação de processos.
+Tenho interesse em segurança defensiva (Blue Team), investigação de incidentes, análise de tráfego e arquiteturas Zero Trust.
 
-Tenho interesse em segurança defensiva (Blue Team), análise de tráfego de redes, investigação de incidentes, segurança de endpoints e arquiteturas Zero Trust. Desenvolvo laboratórios práticos voltados à infraestrutura de redes e à análise de eventos de segurança.
+Pesquisadora em Computação Quântica, com experiência em geração de números aleatórios quânticos (QRNG) e estudos em criptografia pós-quântica aplicada a ambientes corporativos.
 
-Na área acadêmica, possuo experiência em pesquisa científica em Computação Quântica, com estudos sobre geração de números aleatórios quânticos (QRNG) em sistemas fotônicos. Atualmente, exploro a aplicação da criptografia pós-quântica em ambientes corporativos, com foco em arquiteturas ZTNA.
-
-### Áreas de interesse
+## <sub>Áreas de interesse</sub>
 
 - Network Security
 - Blue Team & Security Operations
@@ -36,7 +34,7 @@ Na área acadêmica, possuo experiência em pesquisa científica em Computação
 - Post-Quantum Cryptography
 - Quantum Computing
 
-### Ferramentas e tecnologias
+## <sub>Ferramentas e tecnologias</sub>
 
 #### Cybersecurity & Networking
 
@@ -73,15 +71,8 @@ Na área acadêmica, possuo experiência em pesquisa científica em Computação
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 
-### Certificações
+## <sub>Certificações</sub>
 
-- Fortinet NSE 1 in Cybersecurity
-- Fortinet NSE 2 in Cybersecurity
-
-### Atualmente estudando
-
-- Fortinet NSE 3 in Cybersecurity
-- SIEM e investigação de incidentes com Splunk
-- Administração de sistemas Linux
-- Segurança e infraestrutura de redes
-- Migração criptográfica pós-quântica
+- Fortinet NSE 1 – Cybersecurity
+- Fortinet NSE 2 – Cybersecurity
+- Fortinet NSE 3 – Cybersecurity
